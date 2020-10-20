@@ -1,4 +1,4 @@
-Welcome to the ES_manage wiki!
+ES_mangeアプリのWikiです．
 
-- [[使い方]]
 - [[アプリの使い方]]
+- [[モデル]]
